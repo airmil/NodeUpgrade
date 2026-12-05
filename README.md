@@ -25,7 +25,7 @@ A Satisfactory mod: pay items to raise or lower the purity of any resource node 
 4. Package **NodeUpgrade** with **Alpakit Release**. The release targets in `Config/Alpakit.ini` are **Windows**, **WindowsServer**, and **LinuxServer**. Linux cross-compilation requires the matching Unreal Clang toolchain and Linux Wwise deployment platform from the official setup guide.
 5. For distribution through ficsit.app, upload the generated **multi-target release zip**. Changing the source configuration alone does not make an existing Windows-only release installable on servers. Increase the plugin version before publishing a new release.
 
-Built against SML 3.12 and game version CL502094 (Satisfactory 1.2). Client: Windows. Dedicated server targets: Windows and Linux. This repository contains only the plugin, not the Unreal/SML starter project or compiled server binaries.
+Build with the SML 3.12.1 starter project (CL520140 headers) and Unreal Engine 5.6.1-css-87 or newer. Client: Windows. Dedicated server targets: Windows and Linux. This repository contains only the plugin, not the Unreal/SML starter project or compiled server binaries.
 
 ### Dedicated server validation
 
