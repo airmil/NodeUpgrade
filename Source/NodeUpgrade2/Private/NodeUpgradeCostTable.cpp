@@ -301,7 +301,7 @@ const FNodeUpgradeCostEntry* FNodeUpgradeCostTable::FindEntry(ENodeUpgradeNodeKi
 
 FString FNodeUpgradeCostTable::GetDefaultFilePath()
 {
-	const TSharedPtr<IPlugin> Plugin = IPluginManager::Get().FindPlugin(TEXT("NodeUpgrade"));
+	const TSharedPtr<IPlugin> Plugin = IPluginManager::Get().FindPlugin(TEXT("NodeUpgrade2"));
 	if (!Plugin.IsValid())
 	{
 		return FString();

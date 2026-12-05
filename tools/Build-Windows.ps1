@@ -9,7 +9,7 @@ $buildTool = Join-Path $EngineRoot 'Engine\Build\BatchFiles\Build.bat'
 $automationTool = Join-Path $EngineRoot 'Engine\Build\BatchFiles\RunUAT.bat'
 $projectFile = Join-Path $ProjectRoot 'FactoryGame.uproject'
 $wwisePlugin = Join-Path $ProjectRoot 'Plugins\Wwise\Wwise.uplugin'
-$modFile = Join-Path $ProjectRoot 'Mods\GameFeatures\NodeUpgrade\NodeUpgrade.uplugin'
+$modFile = Join-Path $ProjectRoot 'Mods\GameFeatures\NodeUpgrade2\NodeUpgrade2.uplugin'
 foreach ($requiredFile in @($buildTool, $automationTool, $projectFile, $wwisePlugin, $modFile)) {
     if (-not (Test-Path -LiteralPath $requiredFile)) {
         throw "Build prerequisite missing: $requiredFile"
@@ -21,12 +21,12 @@ foreach ($requiredFile in @($buildTool, $automationTool, $projectFile, $wwisePlu
 if ($LASTEXITCODE -ne 0) { throw "Editor build failed: $LASTEXITCODE" }
 
 & $automationTool "-ScriptsForProject=$projectFile" PackagePlugin "-project=$projectFile" `
-    -clientconfig=Shipping -serverconfig=Shipping -utf8output -DLCName=NodeUpgrade `
+    -clientconfig=Shipping -serverconfig=Shipping -utf8output -DLCName=NodeUpgrade2 `
     -build -platform=Win64 -server -serverplatform=Win64 -nocompileeditor -installed -merge
 if ($LASTEXITCODE -ne 0) { throw "Alpakit packaging failed: $LASTEXITCODE" }
 
-$archivePath = Join-Path $ProjectRoot 'Saved\ArchivedPlugins\NodeUpgrade'
-foreach ($archiveName in @('NodeUpgrade-Windows.zip', 'NodeUpgrade-WindowsServer.zip', 'NodeUpgrade.zip')) {
+$archivePath = Join-Path $ProjectRoot 'Saved\ArchivedPlugins\NodeUpgrade2'
+foreach ($archiveName in @('NodeUpgrade2-Windows.zip', 'NodeUpgrade2-WindowsServer.zip', 'NodeUpgrade2.zip')) {
     $archiveFile = Join-Path $archivePath $archiveName
     if (-not (Test-Path -LiteralPath $archiveFile)) { throw "Expected archive missing: $archiveFile" }
     Get-Item -LiteralPath $archiveFile | Select-Object FullName, Length, LastWriteTime

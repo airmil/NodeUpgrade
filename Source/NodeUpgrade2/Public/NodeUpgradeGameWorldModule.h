@@ -9,7 +9,7 @@
  * Registers the subsystem and the debug chat command. No Blueprint asset is needed.
  */
 UCLASS()
-class NODEUPGRADE_API UNodeUpgradeGameWorldModule : public UGameWorldModule
+class NODEUPGRADE2_API UNodeUpgradeGameWorldModule : public UGameWorldModule
 {
 	GENERATED_BODY()
 

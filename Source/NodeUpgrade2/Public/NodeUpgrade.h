@@ -3,7 +3,7 @@
 #include "CoreMinimal.h"
 #include "Modules/ModuleManager.h"
 
-NODEUPGRADE_API DECLARE_LOG_CATEGORY_EXTERN(LogNodeUpgrade, Log, All);
+NODEUPGRADE2_API DECLARE_LOG_CATEGORY_EXTERN(LogNodeUpgrade, Log, All);
 
 class AFGCharacterPlayer;
 class UInputComponent;

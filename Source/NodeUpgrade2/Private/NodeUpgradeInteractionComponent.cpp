@@ -24,8 +24,8 @@ namespace
 	 * Asset created in the editor (see docs/SETUP.md). The key itself is set by MC_NodeUpgrade and can be rebound in the game's controls.
 	 * "Inputs" is the folder scanned for FGChildInputMappingContext by the Game Feature Data created by Alpakit (DefaultAlpakit.ini).
 	 */
-	const TCHAR* const OpenMenuActionPath = TEXT("/NodeUpgrade/Inputs/IA_NodeUpgrade_OpenMenu.IA_NodeUpgrade_OpenMenu");
-	const TCHAR* const MappingContextPath = TEXT("/NodeUpgrade/Inputs/MC_NodeUpgrade.MC_NodeUpgrade");
+	const TCHAR* const OpenMenuActionPath = TEXT("/NodeUpgrade2/Inputs/IA_NodeUpgrade_OpenMenu.IA_NodeUpgrade_OpenMenu");
+	const TCHAR* const MappingContextPath = TEXT("/NodeUpgrade2/Inputs/MC_NodeUpgrade.MC_NodeUpgrade");
 
 	/** PlayerMappableKeySettings name of IA_NodeUpgrade_OpenMenu (tools/create-input-assets.py, IA_KEY_NAME): the game's input functions use it. */
 	const TCHAR* const MenuKeyMappingName = TEXT("NodeUpgrade_OpenMenu");

@@ -55,7 +55,7 @@ DECLARE_MULTICAST_DELEGATE(FOnNodeUpgradeStateChanged);
  * clients send their requests through UNodeUpgradeRemoteCallObject and receive the records and the host's cost table.
  */
 UCLASS()
-class NODEUPGRADE_API ANodeUpgradeSubsystem : public AModSubsystem, public IFGSaveInterface
+class NODEUPGRADE2_API ANodeUpgradeSubsystem : public AModSubsystem, public IFGSaveInterface
 {
 	GENERATED_BODY()
 

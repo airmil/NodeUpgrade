@@ -14,7 +14,7 @@ class UUserWidget;
  * before reusing them in the menu, so that nothing is called with a guessed signature.
  */
 UCLASS()
-class NODEUPGRADE_API UNodeUpgradeDevLibrary : public UBlueprintFunctionLibrary
+class NODEUPGRADE2_API UNodeUpgradeDevLibrary : public UBlueprintFunctionLibrary
 {
 	GENERATED_BODY()
 

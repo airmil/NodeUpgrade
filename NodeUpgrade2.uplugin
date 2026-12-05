@@ -1,17 +1,17 @@
 {
 	"FileVersion": 3,
-	"Version": 1,
-	"VersionName": "1.2.0",
-	"SemVersion": "1.2.0",
+	"Version": 2,
+	"VersionName": "2.0.0",
+	"SemVersion": "2.0.0",
 	"GameVersion": ">=520140",
-	"FriendlyName": "Node Upgrade",
+	"FriendlyName": "NodeUpgrade 2",
 	"Description": "Upgrade or downgrade the purity of resource nodes by paying items.",
 	"Category": "Modding",
-	"CreatedBy": "Charlie",
-	"CreatedByURL": "",
-	"DocsURL": "",
+	"CreatedBy": "airmil, based on Node Upgrade by Charlie (Machli3)",
+	"CreatedByURL": "https://github.com/airmil",
+	"DocsURL": "https://github.com/airmil/NodeUpgrade/tree/nodeupgrade2",
 	"MarketplaceURL": "",
-	"SupportURL": "",
+	"SupportURL": "https://github.com/airmil/NodeUpgrade/issues",
 	"CanContainContent": true,
 	"IsBetaVersion": false,
 	"IsExperimentalVersion": false,
@@ -19,7 +19,7 @@
 	"BuiltInInitialFeatureState": "Active",
 	"Modules": [
 		{
-			"Name": "NodeUpgrade",
+			"Name": "NodeUpgrade2",
 			"Type": "Runtime",
 			"LoadingPhase": "Default"
 		}

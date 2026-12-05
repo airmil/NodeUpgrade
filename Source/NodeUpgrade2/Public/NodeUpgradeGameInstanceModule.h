@@ -10,7 +10,7 @@
  * and the remote call object of hosted multiplayer.
  */
 UCLASS()
-class NODEUPGRADE_API UNodeUpgradeGameInstanceModule : public UGameInstanceModule
+class NODEUPGRADE2_API UNodeUpgradeGameInstanceModule : public UGameInstanceModule
 {
 	GENERATED_BODY()
 

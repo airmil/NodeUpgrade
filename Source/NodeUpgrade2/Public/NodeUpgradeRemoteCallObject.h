@@ -13,7 +13,7 @@ class AFGResourceNode;
  * The host always acts with the requesting player's own character (GetOwnerPlayerCharacter), never one sent by the client.
  */
 UCLASS(NotBlueprintable)
-class NODEUPGRADE_API UNodeUpgradeRemoteCallObject : public UFGRemoteCallObject
+class NODEUPGRADE2_API UNodeUpgradeRemoteCallObject : public UFGRemoteCallObject
 {
 	GENERATED_BODY()
 

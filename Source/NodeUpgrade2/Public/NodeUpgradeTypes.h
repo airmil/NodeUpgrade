@@ -41,7 +41,7 @@ enum class ENodeUpgradeNodeKind : uint8
 
 /** An item class and a quantity, as paid or refunded. */
 USTRUCT()
-struct NODEUPGRADE_API FNodeUpgradeItemAmount
+struct NODEUPGRADE2_API FNodeUpgradeItemAmount
 {
 	GENERATED_BODY()
 
@@ -57,7 +57,7 @@ struct NODEUPGRADE_API FNodeUpgradeItemAmount
 
 /** What the player actually paid for one tier of one node. Refunds are always based on this, never on the current config. */
 USTRUCT()
-struct NODEUPGRADE_API FNodeUpgradeTierPayment
+struct NODEUPGRADE2_API FNodeUpgradeTierPayment
 {
 	GENERATED_BODY()
 
@@ -67,7 +67,7 @@ struct NODEUPGRADE_API FNodeUpgradeTierPayment
 
 /** Saved state of one modified node. Only nodes that were modified by the mod have a record. */
 USTRUCT()
-struct NODEUPGRADE_API FNodeUpgradeRecord
+struct NODEUPGRADE2_API FNodeUpgradeRecord
 {
 	GENERATED_BODY()
 
@@ -95,7 +95,7 @@ struct NODEUPGRADE_API FNodeUpgradeRecord
 
 /** One item line of the host's cost table, as sent to multiplayer clients (class names, resolved on each machine). */
 USTRUCT()
-struct NODEUPGRADE_API FNodeUpgradeNetCostItem
+struct NODEUPGRADE2_API FNodeUpgradeNetCostItem
 {
 	GENERATED_BODY()
 
@@ -111,7 +111,7 @@ struct NODEUPGRADE_API FNodeUpgradeNetCostItem
 
 /** One entry of the host's cost table, as sent to multiplayer clients. */
 USTRUCT()
-struct NODEUPGRADE_API FNodeUpgradeNetCostEntry
+struct NODEUPGRADE2_API FNodeUpgradeNetCostEntry
 {
 	GENERATED_BODY()
 
@@ -134,7 +134,7 @@ struct NODEUPGRADE_API FNodeUpgradeNetCostEntry
  * even when the host edited its costs.json.
  */
 USTRUCT()
-struct NODEUPGRADE_API FNodeUpgradeNetCostTable
+struct NODEUPGRADE2_API FNodeUpgradeNetCostTable
 {
 	GENERATED_BODY()
 

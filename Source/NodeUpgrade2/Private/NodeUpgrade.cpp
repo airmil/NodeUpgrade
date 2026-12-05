@@ -31,4 +31,4 @@ void FNodeUpgradeModule::HandlePlayerInputInitialized(AFGCharacterPlayer* Charac
 	UNodeUpgradeInteractionComponent::BindToPlayer(Character, InputComponent);
 }
 
-IMPLEMENT_MODULE(FNodeUpgradeModule, NodeUpgrade)
+IMPLEMENT_MODULE(FNodeUpgradeModule, NodeUpgrade2)

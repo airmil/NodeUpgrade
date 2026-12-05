@@ -25,7 +25,7 @@ struct FNodeUpgradeCostEntry
  * Upgrade costs loaded from Resources/costs.json (copy of data/costs.json).
  * Plain data, no UObject reference: item classes are resolved and cached by the subsystem.
  */
-class NODEUPGRADE_API FNodeUpgradeCostTable
+class NODEUPGRADE2_API FNodeUpgradeCostTable
 {
 public:
 	/**

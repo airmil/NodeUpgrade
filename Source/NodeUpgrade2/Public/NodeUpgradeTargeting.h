@@ -7,7 +7,7 @@ class AFGCharacterPlayer;
 class AFGResourceNode;
 
 /** Finds the resource node the player is aiming at. Runs only when called (key press, chat command): never ticks. */
-class NODEUPGRADE_API FNodeUpgradeTargeting
+class NODEUPGRADE2_API FNodeUpgradeTargeting
 {
 public:
 	/** Max distance of the fallback camera trace, in cm. */

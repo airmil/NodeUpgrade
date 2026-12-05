@@ -10,7 +10,7 @@ class UWorld;
  * Decides the hint line "Press {Key} to upgrade this node" shown under the game's look-at prompt (UNodeUpgradeHintRowWidget).
  * Runs only when the actor the player looks at changes (the game's own event) and when the menu closes, never in a Tick.
  */
-class NODEUPGRADE_API FNodeUpgradeLookAtHint
+class NODEUPGRADE2_API FNodeUpgradeLookAtHint
 {
 public:
 	/**

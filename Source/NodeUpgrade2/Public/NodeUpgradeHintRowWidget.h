@@ -13,7 +13,7 @@ class URichTextBlock;
  * Never ticks: the key to show is pushed by SetHintKey when the looked-at actor changes.
  */
 UCLASS()
-class NODEUPGRADE_API UNodeUpgradeHintRowWidget : public UUserWidget
+class NODEUPGRADE2_API UNodeUpgradeHintRowWidget : public UUserWidget
 {
 	GENERATED_BODY()
 

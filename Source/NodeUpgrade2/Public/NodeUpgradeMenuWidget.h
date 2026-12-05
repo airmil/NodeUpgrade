@@ -43,7 +43,7 @@ struct FNodeUpgradeTextStyle
  * Holds no rule of its own: everything comes from ANodeUpgradeSubsystem.
  */
 UCLASS()
-class NODEUPGRADE_API UNodeUpgradeMenuWidget : public UFGInteractWidget
+class NODEUPGRADE2_API UNodeUpgradeMenuWidget : public UFGInteractWidget
 {
 	GENERATED_BODY()
 

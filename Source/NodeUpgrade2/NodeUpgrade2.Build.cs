@@ -2,9 +2,9 @@ using UnrealBuildTool;
 using System.IO;
 using System;
 
-public class NodeUpgrade : ModuleRules
+public class NodeUpgrade2 : ModuleRules
 {
-	public NodeUpgrade(ReadOnlyTargetRules Target) : base(Target)
+	public NodeUpgrade2(ReadOnlyTargetRules Target) : base(Target)
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
 		CppStandard = CppStandardVersion.Cpp20;

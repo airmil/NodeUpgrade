@@ -20,7 +20,7 @@ struct FKeyEvent;
  * Never ticks: the node is looked up only when the key is pressed.
  */
 UCLASS()
-class NODEUPGRADE_API UNodeUpgradeInteractionComponent : public UActorComponent
+class NODEUPGRADE2_API UNodeUpgradeInteractionComponent : public UActorComponent
 {
 	GENERATED_BODY()
 

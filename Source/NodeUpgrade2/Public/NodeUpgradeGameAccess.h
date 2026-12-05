@@ -14,7 +14,7 @@ class UNodeUpgradeInteractionComponent;
  * Access is granted by Config/AccessTransformers.ini (Friend=...FriendClass="FNodeUpgradeGameAccess").
  * Must stay in the global namespace: the friend declarations injected in the game headers are unqualified.
  */
-class NODEUPGRADE_API FNodeUpgradeGameAccess
+class NODEUPGRADE2_API FNodeUpgradeGameAccess
 {
 public:
 	/** AFGBuildableResourceExtractor::CalculateProductionCycleTime (private): refreshes the cached cycle time from the node's current multiplier. */

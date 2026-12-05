@@ -1,8 +1,8 @@
-# Node Upgrade
+# NodeUpgrade 2
 
 A Satisfactory mod: pay items to raise or lower the purity of any resource node (**Impure → Normal → Pure**). Miners and extractors already built on the node run at the new speed immediately.
 
-**Download and full description: [ficsit.app/mod/NodeUpgrade](https://ficsit.app/mod/NodeUpgrade)**, or install it with Satisfactory Mod Manager.
+NodeUpgrade 2 is an independent fork of [Node Upgrade by Charlie (Machli3)](https://github.com/Machli3/NodeUpgrade). Install the matching NodeUpgrade 2 release on your client and server. Start with a new save when testing the fork. Migration of saves from the original mod has yet to be verified.
 
 ![The upgrade menu](images/menu.jpg)
 
@@ -20,12 +20,12 @@ A Satisfactory mod: pay items to raise or lower the purity of any resource node 
 
 ## Building from source
 1. Set up the Satisfactory modding environment (Unreal Engine CSS, Visual Studio 2022, Wwise, SML starter project) as described in the [official modding documentation](https://docs.ficsit.app/satisfactory-modding/latest/).
-2. Put the contents of this repository in `Mods/GameFeatures/NodeUpgrade/` of the starter project.
+2. Put the contents of this repository in `Mods/GameFeatures/NodeUpgrade2/` of the starter project.
 3. Generate the Visual Studio project files and build **Development Editor / Win64**.
-4. Package **NodeUpgrade** with **Alpakit Release**. The release targets in `Config/Alpakit.ini` are **Windows**, **WindowsServer**, and **LinuxServer**. Linux cross-compilation requires the matching Unreal Clang toolchain and Linux Wwise deployment platform from the official setup guide.
+4. Package **NodeUpgrade 2** with **Alpakit Release**. The release targets in `Config/Alpakit.ini` are **Windows** and **WindowsServer**.
 5. For distribution through ficsit.app, upload the generated **multi-target release zip**. Changing the source configuration alone does not make an existing Windows-only release installable on servers. Increase the plugin version before publishing a new release.
 
-Build with the SML 3.12.1 starter project (CL520140 headers) and Unreal Engine 5.6.1-css-87 or newer. Client: Windows. Dedicated server targets: Windows and Linux. This repository contains only the plugin, not the Unreal/SML starter project or compiled server binaries.
+Build with the SML 3.12.1 starter project (CL520140 headers) and Unreal Engine 5.6.1-css-87 or newer. Client: Windows. Dedicated server release target: Windows. This repository contains only the plugin, not the Unreal/SML starter project or compiled server binaries.
 
 ### Dedicated server validation
 
@@ -46,11 +46,11 @@ See the official [dedicated server installation guide](https://docs.ficsit.app/s
 |---|---|
 | `Source/` | All the C++ code (menu, look-at hint, rules, save data, targeting, chat commands). |
 | `Content/` | The input action, the input mapping context, the Game Feature Data asset and the translations (`Localization/`). |
-| `Resources/` | `costs.json` (prices per resource) and the in-game icon. |
+| `Resources/` | `costs.json` (prices per resource). |
 | `Config/` | Alpakit and access transformer settings. |
 
 ## AI usage
-This mod was made with the help of an AI assistant (Anthropic Claude): the C++ code, the translations (not yet reviewed by native speakers), the logo and these texts were written by the AI, following the author's design. Game design, balancing and in-game testing were done by the author.
+This mod was made with the help of an AI assistant (Anthropic Claude): the C++ code, the translations (not yet reviewed by native speakers), the logo and these texts were written by the AI, following the author's design. Game design, balancing and original in-game testing were done by Charlie. Codex assisted with the fork, compatibility changes, testing tools, and release text.
 
 The menu follows the game language (here in French):
 

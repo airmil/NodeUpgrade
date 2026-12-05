@@ -16,7 +16,7 @@ class UCommandSender;
  * Messages are developer-only: they use LOCTEXT (namespace NodeUpgradeDebug) but are intentionally not translated.
  */
 UCLASS()
-class NODEUPGRADE_API ANodeUpgradeChatCommand : public AChatCommandInstance
+class NODEUPGRADE2_API ANodeUpgradeChatCommand : public AChatCommandInstance
 {
 	GENERATED_BODY()
 
