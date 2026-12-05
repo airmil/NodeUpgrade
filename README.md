@@ -2,7 +2,9 @@
 
 A Satisfactory mod: pay items to raise or lower the purity of any resource node (**Impure → Normal → Pure**). Miners and extractors already built on the node run at the new speed immediately.
 
-NodeUpgrade 2 is an independent fork of [Node Upgrade by Charlie (Machli3)](https://github.com/Machli3/NodeUpgrade). Install the matching NodeUpgrade 2 release on your client and server. Start with a new save when testing the fork. Migration of saves from the original mod has yet to be verified.
+NodeUpgrade 2 is an independent fork of [Node Upgrade by Charlie (Machli3)](https://github.com/Machli3/NodeUpgrade). Install the matching NodeUpgrade 2 release on your client and server.
+
+**Incompatible with the original Node Upgrade (`NodeUpgrade`).** Use only one of these mods per client or server. NodeUpgrade 2 has its own mod directory, `FactoryGame/Mods/GameFeatures/NodeUpgrade2`, and its own `Resources/costs.json`. Both versions register the same `/nu` command and operate on the same resource nodes. Remove or disable the original mod on the client and server before switching. Test the switch on a new save. Migration of records from the original mod has yet to be verified.
 
 ![The upgrade menu](images/menu.jpg)
 
